@@ -1,4 +1,4 @@
-# KBR logo classifier
+# Logo classifier
 
 Transfer-learning CNN for classifying a cropped image as `kbr` or `not_kbr`.
 It uses ImageNet-pretrained torchvision ResNet18 and tunes learning rate and
